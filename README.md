@@ -1,6 +1,6 @@
 # Employee Management REST API
 
-## 📌 Overview
+## Overview
 
 This project is a **RESTful Employee Management API** built using **FastAPI**.
 It provides secure CRUD operations to manage employees in a company, following REST principles, proper HTTP status codes, validation, authentication, and unit testing.
@@ -15,7 +15,7 @@ The API supports:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * **Python 3.12**
 * **FastAPI**
@@ -27,7 +27,7 @@ The API supports:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 employee-api/
@@ -47,20 +47,21 @@ employee-api/
 │   └── employees_test.py
 ├── requirements.txt
 └── README.md
+|__DockerFile
 ```
 
 ---
 
-## ⚙️ Setup Instructions
+## Setup Instructions
 
-### 1️⃣ Clone the Repository
+### 1. Clone the Repository
 
 ```bash
 git clone <repository-url>
 cd employee-api
 ```
 
-### 2️⃣ Create Virtual Environment
+### 2. Create Virtual Environment
 
 ```bash
 python -m venv myenv
@@ -68,7 +69,7 @@ source myenv/bin/activate   # Linux / Mac
 myenv\Scripts\activate      # Windows
 ```
 
-### 3️⃣ Install Dependencies
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -76,7 +77,7 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ Run the Application
+## 4. Run the Application
 
 ```bash
 uvicorn app.main:app --reload
@@ -90,7 +91,7 @@ http://localhost:8000
 
 ---
 
-## 📘 API Documentation (Swagger)
+## API Documentation (Swagger)
 
 FastAPI provides interactive API documentation automatically.
 
@@ -102,7 +103,7 @@ FastAPI provides interactive API documentation automatically.
 
 ---
 
-## 🔐 Authentication
+## Authentication
 
 This API uses **JWT token-based authentication**.
 
@@ -138,7 +139,7 @@ All employee endpoints require authentication.
 
 ---
 
-## 👨‍💼 Employee API Endpoints
+## Employee API Endpoints
 
 ### Create Employee
 
@@ -184,7 +185,7 @@ Example:
 
 ---
 
-## ✅ Validation & Error Handling
+## Validation & Error Handling
 
 * Email must be valid and unique
 * Name cannot be empty
@@ -198,7 +199,7 @@ Example:
 
 ---
 
-## 🧪 Running Tests
+## Running Tests
 
 Run unit tests using Pytest:
 
@@ -215,7 +216,7 @@ Tests cover:
 
 ---
 
-## 🧾 Summary
+## Summary
 
 This project demonstrates:
 
